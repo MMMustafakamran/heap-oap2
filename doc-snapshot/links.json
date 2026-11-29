@@ -1,6 +1,6 @@
 {
  "root": "vue/openai-agents-python",
- "savedAt": "2026-11-18",
+ "savedAt": "2026-11-29",
  "pages": {
   "/vue/openai-agents-python/prebuilt-components": [],
   "/vue/openai-agents-python/custom-look-and-feel/headless-ui": [],
@@ -84,6 +84,7 @@
   "/vue/openai-agents-python/inspector": [
    "/vue/openai-agents-python/AG-UI-Streams",
    "/vue/openai-agents-python/agent-config",
+   "/vue/openai-agents-python/agentic-protocols/ag-ui",
    "/vue/openai-agents-python/backend/copilot-runtime",
    "/vue/openai-agents-python/backend/runtime-endpoints",
    "/vue/openai-agents-python/frontend-tools",

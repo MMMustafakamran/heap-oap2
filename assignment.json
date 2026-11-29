@@ -4,13 +4,13 @@
  "repo": "OpenAIAgents-Vue",
  "docBase": "https://docs.copilotkit.ai/vue/openai-agents-python/",
  "versions": {
-  "@copilotkit/vue": "1.90.0",
-  "@copilotkit/runtime": "1.90.0",
+  "@copilotkit/vue": "1.90.2",
+  "@copilotkit/runtime": "1.90.2",
   "@ag-ui/client": "1.0.5",
   "vue": "3.5.45",
-  "vite": "8.3.8",
-  "openai-agents": "0.25.0",
-  "ag-ui-openai-agents": "0.1.0"
+  "vite": "8.4.0",
+  "openai-agents": "0.26.0",
+  "ag-ui-openai-agents": "0.2.0"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
