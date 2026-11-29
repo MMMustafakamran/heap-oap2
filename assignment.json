@@ -149,7 +149,7 @@
     {
      "text": null,
      "clip": "OAI-vue-01-Quickstart",
-     "loom": "https://www.loom.com/share/d49f17229ae8460baef9bef577ac8907",
+     "loom": "https://www.loom.com/share/8b2bb4732a1a42a59c9c25d340964fbe",
      "narration": {
       "clip": "OAI-vue-01-Quickstart",
       "segments": [
@@ -183,7 +183,7 @@
        }
       ]
      },
-     "filmed": "2026-11-27"
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -231,8 +231,8 @@
     {
      "text": "Prebuilt Components - Vue",
      "clip": "OAI-vue-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/86112fced66e4c5e841611ecaa7b6e38",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/f4e59e6a665844f797da1977f3e58bc9",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -260,8 +260,8 @@
     {
      "text": "Slots - Vue",
      "clip": "OAI-vue-03-Slots",
-     "loom": "https://www.loom.com/share/e3c1700dc4aa4e2b8f3077eb99d0638e",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/c6917193e5a140519e27584e0169c016",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -287,8 +287,8 @@
     {
      "text": "Headless UI - Vue",
      "clip": "OAI-vue-04-HeadlessUi",
-     "loom": "https://www.loom.com/share/0c631bb700554b788722509317d9677e",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/22b96615a01d44e8bfc7fda61ca6ecd3",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -344,8 +344,8 @@
     {
      "text": "Threads Drawer - Vue",
      "clip": "OAI-vue-06-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/f2722d89ef804acabf7486718155b618",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/dbf000d08286489695c373d61e139e22",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -373,8 +373,8 @@
     {
      "text": "Headless Threads - Vue",
      "clip": "OAI-vue-07-HeadlessThreads",
-     "loom": "https://www.loom.com/share/d32a95501bca4fba97935d9b786c6181",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/e6f104f2d1f24b3ea1fcf245174393dc",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -400,8 +400,8 @@
     {
      "text": "Frontend-tools - Vue",
      "clip": "OAI-vue-12-FrontendTools",
-     "loom": "https://www.loom.com/share/90df1e2888824f6fbeba789078ae0020",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/29c9246251ba40fdb846f84b0284844f",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -427,8 +427,8 @@
     {
      "text": "Components as Tools - Vue",
      "clip": "OAI-vue-13-ToolBased",
-     "loom": "https://www.loom.com/share/85df84917feb4dce918ade1fa850e6c0",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/8fff1cb655b94de68e913b13eda2c120",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -458,8 +458,8 @@
     {
      "text": "Tool Call Rendering - Vue",
      "clip": "OAI-vue-14-ToolRendering",
-     "loom": "https://www.loom.com/share/0f03391d8d5646fc93de195a448319d2",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/b6cb75162ab745649892db7414811bfa",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -489,8 +489,8 @@
     {
      "text": "Issue",
      "clip": "OAI-vue-15-StateRendering",
-     "loom": "https://www.loom.com/share/2649252a2b214b48aaa0104dee4dbcc7",
-     "filmed": "2026-11-27",
+     "loom": "https://www.loom.com/share/b00d9177e7344b9796f01d9f70473834",
+     "filmed": "2026-11-29",
      "narration": {
       "clip": "OAI-vue-15-StateRendering",
       "segments": [
@@ -579,8 +579,8 @@
     {
      "text": "MCP Apps - Vue",
      "clip": "OAI-vue-16-McpApps",
-     "loom": "https://www.loom.com/share/f2c764a965af457ca33674be5cd78f67",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/76b3e055fd94483bbe44fa63e18c4f0e",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -609,8 +609,8 @@
     {
      "text": "Shared State - Vue",
      "clip": "OAI-vue-22-SharedState",
-     "loom": "https://www.loom.com/share/59b16a51b3854cb8bd2bf6a3aa319e16",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/1aa458fe8de1484696d49629acacd3d4",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -640,8 +640,8 @@
     {
      "text": "Render agent state in your app - Vue",
      "clip": "OAI-vue-23-SharedStateRendering",
-     "loom": "https://www.loom.com/share/4d269fe4e5ca4c2399d4c75ee4b5c914",
-     "filmed": "2026-11-27",
+     "loom": "https://www.loom.com/share/a7711e2fc9084652955a17474ee82fef",
+     "filmed": "2026-11-29",
      "narration": "narration/scripts/OAI-vue-23-SharedStateRendering.json"
     }
    ],
@@ -686,8 +686,8 @@
     {
      "text": "State Streaming - Vue",
      "clip": "OAI-vue-24-SharedStateStreaming",
-     "loom": "https://www.loom.com/share/7c3cd252f5294c899bb1f8355485ac6f",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/d4e17b5a0b7545618aeb5715b9f96c1f",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -713,8 +713,8 @@
     {
      "text": "Agent Read-Only Context - Vue",
      "clip": "OAI-vue-25-SharedStateReadonly",
-     "loom": "https://www.loom.com/share/a134c7ff22ee41dd939822ddd9222b24",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/dc7a5b501f4f4f488890c7848729a108",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -744,8 +744,8 @@
     {
      "text": "HITL Overview - Vue",
      "clip": "OAI-vue-26-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/322460d721ff4ca8a48e4c3ddb5c2362",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/b4eb809970354c2a9870c715abe09983",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -823,8 +823,8 @@
     {
      "text": "Governed Action Approval UI - Vue",
      "clip": "OAI-vue-27-GovernedActions",
-     "loom": "https://www.loom.com/share/dc279ff85eb746ba87ed5c3bf7500f84",
-     "filmed": "2026-11-24"
+     "loom": "https://www.loom.com/share/d596f8715a224b3fa2eb20aa73ea3efc",
+     "filmed": "2026-11-29"
     }
    ],
    "review": {
@@ -850,8 +850,8 @@
     {
      "text": null,
      "clip": "OAI-vue-28-WebMcp",
-     "loom": "https://www.loom.com/share/4b4068bae76b45d8b858ff4fd9c14b4b",
-     "filmed": "2026-11-24",
+     "loom": "https://www.loom.com/share/1d2b884071f04646aa570c33c5b1fd64",
+     "filmed": "2026-11-29",
      "narration": null
     }
    ],
@@ -882,8 +882,8 @@
     {
      "text": null,
      "clip": "OAI-vue-29-SubAgents",
-     "loom": "https://www.loom.com/share/fb34034821a3462a94c065996f4e3b1e",
-     "filmed": "2026-11-27",
+     "loom": "https://www.loom.com/share/755571609a1a4ab587a9d9ef57b944b3",
+     "filmed": "2026-11-29",
      "narration": "narration/scripts/OAI-vue-29-SubAgents.json"
     }
    ],
@@ -990,8 +990,8 @@
     {
      "text": "Issue",
      "clip": "OAI-vue-09-AgentConfig",
-     "loom": "https://www.loom.com/share/021a0a18454d460b85cb8b335734ea2f",
-     "filmed": "2026-11-27",
+     "loom": "https://www.loom.com/share/266a3df62e9b41b8be5d54fc376c8f3f",
+     "filmed": "2026-11-29",
      "narration": {
       "clip": "OAI-vue-09-AgentConfig",
       "segments": [
