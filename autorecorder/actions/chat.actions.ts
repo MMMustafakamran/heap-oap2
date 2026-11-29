@@ -1,36 +1,17 @@
-/** Page group "chat": per-page handlers (page id -> handler), FINDING_EVIDENCE via registerDocEvidence. */
+/** Page group "chat": per-page handlers (page id -> handler), finding data from assignment.json (quickstart.actions.ts). */
 import { type PageActionHandler, type PageRecordConfig } from '../core/types';
 import { runStandardAction, sendPrompt } from '../core/actions';
 import { sleep } from '../core/overlays/cursor';
 import { checkpoint, mark } from '../core/timeline';
-import { type DocEvidence, showFinding } from './doc-evidence';
-import { registerDocEvidence } from '../core/doc-evidence';
-import { glideClick, glideTo } from './glide-click';
+import { FINDING_NOTES, writeFindingNote } from './quickstart.actions';
+import { glideClick, glideTo } from '../core/glide-click';
 import { type Page } from 'playwright';
-
-/** ❌ pages. Evidence texts checked against the rendered pages (2026-11-17). */
-export const FINDING_EVIDENCE: Record<string, DocEvidence[]> = {
-  'agent-config': [
-    { text: 'The page publishes its typed config with useAgentContext', caption: 'no Vue code for it; the Code tab only has React page.tsx / use-agent-config.ts' },
-    { text: 'model=MODEL,', caption: 'MODEL and chat_settings come from demo_agents._common, never shown' },
-  ],
-};
-registerDocEvidence(FINDING_EVIDENCE);
-
-const NOTES: Record<string, string> = {
-  'agent-config': [
-    'page says the ui publishes tone expertise and length with useagentcontext and the agent follows it',
-    'theres no vue code for that at all,the code tab only has react page.tsx and use-agent-config.ts',
-    'agent_config.py also uses MODEL and chat_settings from demo_agents._common which is never shown',
-    'so a vue reader cant build it,i wrote the vue selects and the missing bits myself',
-  ].join('\n'),
-};
 
 async function withFinding(page: Page, config: PageRecordConfig, run: () => Promise<void>) {
   try {
     await run();
   } finally {
-    await showFinding(page, config, undefined, NOTES[config.id]);
+    await writeFindingNote(page, FINDING_NOTES[config.id], `finding-${config.id}.txt`);
   }
 }
 

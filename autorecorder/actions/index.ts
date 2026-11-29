@@ -7,7 +7,7 @@ import { type ActionContext, type PageActionHandler, type PageRecordConfig } fro
 import { runStandardAction } from '../core/actions';
 import { type Page } from 'playwright';
 
-import { waitForPageReady } from './page-ready';
+import { waitForPageReady } from '../core/page-ready';
 import { runVueQuickstartAction } from './quickstart.actions';
 import { ACTIONS_CHAT } from './chat.actions';
 import { ACTIONS_GENUI } from './genui.actions';

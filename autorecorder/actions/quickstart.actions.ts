@@ -1,32 +1,39 @@
+import { type Page } from 'playwright';
 import { type PageActionHandler } from '../core/types';
 import { runStandardAction } from '../core/actions';
-import { type DocEvidence, showFinding } from './doc-evidence';
 import { registerDocEvidence } from '../core/doc-evidence';
+import { loadFindings } from '../core/findings';
+import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
+import { humanizeNote } from '../core/overlays/note-style';
+import { mark } from '../core/timeline';
+import { voiceGate } from '../core/voice';
 
-/** Texts checked against the rendered page (2026-11-18). FINDINGS.md #1. */
-export const FINDING_EVIDENCE: Record<string, DocEvidence[]> = {
-  quickstart: [
-    { text: 'Already have an agent? Do not use BuiltInAgent', caption: 'The page only sets up BuiltInAgent and says not to use it with your own agent' },
-    { text: "use your framework's quickstart for the runtime wiring", caption: 'It points to the framework quickstart, which is this page: no OpenAI Agents SDK wiring' },
-  ],
-};
+/**
+ * Finding data of every page group (quickstart, chat, genui, interact): the `finding` records in
+ * assignment.json (evidence checked against the rendered pages; notes in the hurried style, AUTORECORDER §2).
+ * Evidence is highlighted by the engine inside the doc step, before the IDE (AUTORECORDER §2).
+ */
+export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE } = loadFindings();
+registerDocEvidence(FINDING_EVIDENCE, { skip: KNOWN_ISSUE });
 
-// Evidence is highlighted by the engine inside the doc step, before the IDE (AUTORECORDER §2).
-registerDocEvidence(FINDING_EVIDENCE);
+const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
 
-/** Generic wording (owner rule): what the page shows vs what a Vue reader needs. */
-const QUICKSTART_FINDING = [
-  'openai agents vue quickstart should show how to hook my openai agents sdk agent into a vue app',
-  'instead it only sets up builtinagent,copilotkits own agent that calls the model directly',
-  'callout even says if u already have an agent dont use builtinagent,use your frameworks quickstart for the wiring',
-  'but this is the framework quickstart,no httpagent no python agent no ag_ui_openai_agents anywhere',
-  'so the chat replies but its not talking to an openai agents agent at all',
-].join('\n');
+/** The Notepad note at the end of a ❌/⚠️ take (humanized), with its timeline marks. */
+export async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
+  if (!note) return;
+  await voiceGate('notepad');
+  mark('notepad');
+  await openNotepad(page, fileName);
+  await typeInNotepad(page, humanizeNote(note), TYPING);
+  await closeNotepad(page, 4000);
+  mark('notepad-closed');
+}
 
+/** FINDINGS.md #1. Generic wording (owner rule): what the page shows vs what a Vue reader needs. */
 export const runVueQuickstartAction: PageActionHandler = async (page, config, root, ctx) => {
   try {
     await runStandardAction(page, config, root, ctx);
   } finally {
-    await showFinding(page, config, undefined, QUICKSTART_FINDING, 'finding-vue-quickstart.txt');
+    await writeFindingNote(page, FINDING_NOTES['quickstart'], 'finding-vue-quickstart.txt');
   }
 };

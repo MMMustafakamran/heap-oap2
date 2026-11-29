@@ -191,7 +191,27 @@
     "approvedAt": null,
     "by": null
    },
-   "added": "2026-11-13"
+   "added": "2026-11-13",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Already have an agent? Do not use BuiltInAgent",
+      "caption": "The page only sets up BuiltInAgent and says not to use it with your own agent"
+     },
+     {
+      "text": "use your framework's quickstart for the runtime wiring",
+      "caption": "It points to the framework quickstart, which is this page: no OpenAI Agents SDK wiring"
+     }
+    ],
+    "note": [
+     "openai agents vue quickstart should show how to hook my openai agents sdk agent into a vue app",
+     "instead it only sets up builtinagent,copilotkits own agent that calls the model directly",
+     "callout even says if u already have an agent dont use builtinagent,use your frameworks quickstart for the wiring",
+     "but this is the framework quickstart,no httpagent no python agent no ag_ui_openai_agents anywhere",
+     "so the chat replies but its not talking to an openai agents agent at all"
+    ]
+   }
   },
   {
    "id": "prebuilt-components",
@@ -519,7 +539,27 @@
     "approvedAt": null,
     "by": null
    },
-   "added": "2026-11-13"
+   "added": "2026-11-13",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "type ResearchState = { status?: string; draft?: string; completed?: number; total?: number };",
+      "caption": "The UI reads status/draft/completed/total"
+     },
+     {
+      "text": "shared_state().update(document=document)",
+      "caption": "The agent only ever writes document"
+     }
+    ],
+    "note": [
+     "state rendering page says the progress panel follows the agents state live",
+     "asked for a draft but the panel never shows the agents state,stays on idle with an empty bar",
+     "the vue component reads status draft completed and total",
+     "but the agent code on the page only writes document into state,so nothing matches",
+     "page also never shows the shared_state_streaming_agent it wraps,had to write that myself"
+    ]
+   }
   },
   {
    "id": "mcp-apps",
@@ -610,7 +650,22 @@
     "approvedAt": null,
     "by": null
    },
-   "added": "2026-11-13"
+   "added": "2026-11-13",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Ask the agent to mark the prototype item as done.",
+      "caption": "The canvas never changes; no agent writes items"
+     }
+    ],
+    "note": [
+     "page says ask the agent to mark the prototype item done and data-done flips to true on the canvas",
+     "agent replies it marked build a prototype as done but the canvas never changes,data-done stays false",
+     "page only shows the vue canvas,for the agent it just says the same agent and links shared state",
+     "that agent only has set_notes,nothing writes items so the canvas cant update"
+    ]
+   }
   },
   {
    "id": "shared-state-streaming",
@@ -837,7 +892,22 @@
     "approvedAt": null,
     "by": null
    },
-   "added": "2026-11-13"
+   "added": "2026-11-13",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "On the frontend, the delegation log is a reactive render of the",
+      "caption": "The delegation-log section has no frontend code"
+     }
+    ],
+    "note": [
+     "subagents page says supervisor delegates with a visible delegation log",
+     "agent does reply in chat but no log shows up anywhere",
+     "rendering a live delegation log is one line of text,no vue code at all",
+     "so the main part of the page,the log,cant be built from the doc"
+    ]
+   }
   },
   {
    "id": "inspector",
@@ -966,7 +1036,26 @@
     "approvedAt": null,
     "by": null
    },
-   "added": "2026-11-13"
+   "added": "2026-11-13",
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "The page publishes its typed config with useAgentContext",
+      "caption": "no Vue code for it; the Code tab only has React page.tsx / use-agent-config.ts"
+     },
+     {
+      "text": "model=MODEL,",
+      "caption": "MODEL and chat_settings come from demo_agents._common, never shown"
+     }
+    ],
+    "note": [
+     "page says the ui publishes tone expertise and length with useagentcontext and the agent follows it",
+     "theres no vue code for that at all,the code tab only has react page.tsx and use-agent-config.ts",
+     "agent_config.py also uses MODEL and chat_settings from demo_agents._common which is never shown",
+     "so a vue reader cant build it,i wrote the vue selects and the missing bits myself"
+    ]
+   }
   }
  ]
 }

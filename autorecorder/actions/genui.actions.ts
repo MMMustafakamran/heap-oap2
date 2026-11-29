@@ -1,30 +1,7 @@
-/** Page group "genui": per-page handlers (page id -> handler), FINDING_EVIDENCE via registerDocEvidence. */
+/** Page group "genui": per-page handlers (page id -> handler), finding data from assignment.json (quickstart.actions.ts). */
 import { type PageActionHandler } from '../core/types';
 import { runStandardAction, sendPrompt } from '../core/actions';
-import { showFinding } from './doc-evidence';
-import { type DocEvidenceItem, registerDocEvidence } from '../core/doc-evidence';
-
-/** Texts checked against the rendered pages (2026-11-17). */
-export const FINDING_EVIDENCE: Record<string, DocEvidenceItem[]> = {
-  'state-rendering': [
-    { text: 'type ResearchState = { status?: string; draft?: string; completed?: number; total?: number };', caption: 'The UI reads status/draft/completed/total' },
-    { text: 'shared_state().update(document=document)', caption: 'The agent only ever writes document' },
-  ],
-};
-
-// Evidence is highlighted by the engine inside the doc step, before the IDE (AUTORECORDER §2).
-registerDocEvidence(FINDING_EVIDENCE);
-
-/** Hurried notes (AUTORECORDER §2): doc says -> happened -> why. */
-const NOTES: Record<string, string> = {
-  'state-rendering': [
-    'state rendering page says the progress panel follows the agents state live',
-    'asked for a draft but the panel never shows the agents state,stays on idle with an empty bar',
-    'the vue component reads status draft completed and total',
-    'but the agent code on the page only writes document into state,so nothing matches',
-    'page also never shows the shared_state_streaming_agent it wraps,had to write that myself',
-  ].join('\n'),
-};
+import { FINDING_NOTES, writeFindingNote } from './quickstart.actions';
 
 const withNote =
   (id: string): PageActionHandler =>
@@ -32,7 +9,7 @@ const withNote =
     try {
       await runStandardAction(page, config, root, ctx);
     } finally {
-      await showFinding(page, config, undefined, NOTES[id]);
+      await writeFindingNote(page, FINDING_NOTES[id], `finding-${config.id}.txt`);
     }
   };
 
