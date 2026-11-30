@@ -4,7 +4,7 @@
 from agents import Agent, ModelSettings, function_tool  # HARNESS: imports never shown on the page
 
 SYSTEM_PROMPT = "You are a helpful concierge. Use your tools when they fit the question."  # HARNESS: never shown
-MODEL = "gpt-5-mini"  # HARNESS: never shown
+MODEL = "gpt-6-luna"  # HARNESS: never shown
 
 
 def chat_settings() -> ModelSettings:  # HARNESS: never shown

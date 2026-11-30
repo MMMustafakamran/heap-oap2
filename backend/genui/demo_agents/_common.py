@@ -2,7 +2,7 @@
 # (a2ui_fixed.py) but never shown or linked on the page. Minimal stand-in.
 from agents import ModelSettings
 
-MODEL = "gpt-4.1-mini"
+MODEL = "gpt-6-luna"
 
 
 def chat_settings(**kwargs) -> ModelSettings:

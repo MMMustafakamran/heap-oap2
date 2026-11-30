@@ -20,7 +20,7 @@ add_openai_agents_fastapi_endpoint(app, DocumentStreamingAgent(shared_state_stre
 reasoning_agent = Agent(
     name="assistant",
     instructions="You are a helpful assistant embedded in a CopilotKit app.",
-    model="gpt-5-mini",
+    model="gpt-6-luna",
     model_settings=ModelSettings(reasoning=Reasoning(effort="medium", summary="auto")),
 )
 add_openai_agents_fastapi_endpoint(app, OpenAIAgentsAgent(reasoning_agent), "/reasoning")

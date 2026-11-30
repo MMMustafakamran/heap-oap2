@@ -12,7 +12,7 @@ from fastapi import FastAPI
 
 # HARNESS: `from demo_agents._common import MODEL, chat_settings` (chat.py, agent_config.py) - _common is never
 # shown or linked on any Vue page, so MODEL and chat_settings are stand-ins.
-MODEL = "gpt-4.1-mini"
+MODEL = "gpt-6-luna"
 
 
 def chat_settings() -> ModelSettings:
