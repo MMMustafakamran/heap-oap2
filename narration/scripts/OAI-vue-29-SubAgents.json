@@ -3,31 +3,47 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the sub-agents page for Vue with OpenAI Agents, and I'm reporting a problem on this page."
+   "text": "So this is the Sub-agents page for Vue, OpenAI Agents, and there's something missing here."
   },
   {
    "at": "evidence",
-   "text": "This is the problem, umm, the page promises a live delegation log, but this section has no frontend code for it, just one line of text."
+   "text": "This section's meant to give you the delegation log, but it's just one line of text, umm, no code."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project with the agent code from the page."
   },
   {
-   "at": "+",
-   "text": "This part, umm, the common settings file and the Vue app around the chat, wasn't on the page, so I added it myself."
+   "at": "added",
+   "text": "This common settings file, the agent imports it but the page never shows it, so I added it."
+  },
+  {
+   "at": "added#2",
+   "text": "And the Vue app around the chat, uh, I had to write that myself too."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. The supervisor should delegate and show a live log of the sub-agents, but, uh, it just replies in chat and no log shows up."
+   "text": "Ok, let's see it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for a short paragraph so the supervisor hands it off."
+  },
+  {
+   "at": "sent",
+   "text": "Alright, this one takes a bit."
+  },
+  {
+   "at": "result",
+   "text": "It answers in the chat, but there's no delegation log anywhere."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page says you get a visible delegation log, but there's no Vue code for it, so the main part of the page can't be built."
+   "text": "So the log is the whole point of the page, and without any Vue code for it you can't build it."
   },
   {
    "at": "+",
-   "text": "So umm, this one needs fixing, please look into it."
+   "text": "Yeah, kindly look into it."
   }
  ],
  "page": "subagents"

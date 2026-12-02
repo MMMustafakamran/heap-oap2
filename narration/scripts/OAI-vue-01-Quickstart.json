@@ -3,31 +3,43 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the quickstart page for Vue with OpenAI Agents, and I'm reporting a problem on this page."
+   "text": "Ok so I'm on the Vue quickstart for OpenAI Agents, and there's a problem I want to show."
   },
   {
    "at": "evidence",
-   "text": "This is the problem, umm, the page only sets up BuiltInAgent, and says not to use it if you already have an agent."
+   "text": "Umm, the page only sets up the built-in agent, and then tells you not to use it if you already have one."
   },
   {
    "at": "evidence#2",
-   "text": "And it says to use your framework's quickstart for the wiring, but, uh, this is that quickstart."
+   "text": "And for the wiring it sends you to your framework's quickstart, which is, uh, this same page."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "So this is my app, everything in it is straight from the page."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. The chat does reply, but it's CopilotKit's built-in agent, not an OpenAI Agents agent."
+   "text": "Alright, let's give it a go."
+  },
+  {
+   "at": "action",
+   "text": "I'm just asking what the app can do."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "result",
+   "text": "And it does answer, but that's CopilotKit's own agent talking, not an OpenAI Agents one."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page should connect a Vue app to an OpenAI Agents SDK agent, but there's no agent wiring and no Python agent at all."
+   "text": "So the quickstart never actually hooks up an OpenAI Agents agent, there's no Python side at all."
   },
   {
    "at": "+",
-   "text": "So this needs a fix, kindly check it."
+   "text": "So yeah, that needs looking at."
   }
  ],
  "page": "quickstart"

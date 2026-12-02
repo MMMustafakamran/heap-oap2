@@ -1,12 +1,42 @@
 {
  "clip": "OAI-vue-23-SharedStateRendering",
  "segments": [
-  {"at": "doc", "text": "Ok so this is the render agent state in your app page for Vue with OpenAI Agents, and I'm reporting a problem on this page."},
-  {"at": "evidence", "text": "This is the problem, umm, the page says to ask the agent to mark the prototype item as done, and the canvas should update, but it never gives an agent that can do that."},
-  {"at": "ide", "text": "This is my project, I've implemented the exact code from the doc."},
-  {"at": "demo", "text": "Moving on to the demo. I asked the agent to mark the prototype item as done, it says it did, but, uh, the canvas doesn't change at all."},
-  {"at": "notepad", "text": "So basically, the page promises the item flips to done, the agent just claims it, and the only linked agent writes notes, not the items, so nothing updates."},
-  {"at": "+", "text": "Alright, that's the issue, kindly sort it out."}
+  {
+   "at": "doc",
+   "text": "Ok, this is the render agent state in your app page, Vue with OpenAI Agents, and I'm flagging an issue on it."
+  },
+  {
+   "at": "evidence",
+   "text": "So the page says, umm, ask the agent to mark the prototype item as done."
+  },
+  {
+   "at": "ide",
+   "text": "Here's my project, the canvas code is the doc's."
+  },
+  {
+   "at": "demo",
+   "text": "Let's start it."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking it to mark the prototype item done, like the page says."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's thinking."
+  },
+  {
+   "at": "result",
+   "text": "It says it's done, but, uh, the canvas doesn't change at all."
+  },
+  {
+   "at": "notepad",
+   "text": "The page only gives the Vue canvas, and the agent it points to only writes notes, nothing updates the items."
+  },
+  {
+   "at": "+",
+   "text": "So please check this one when you can."
+  }
  ],
  "page": "shared-state-rendering"
 }

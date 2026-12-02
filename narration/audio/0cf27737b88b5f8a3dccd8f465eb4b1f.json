@@ -1,0 +1,9 @@
+{
+ "text": "So the frontend and the agent are using different state keys, that's why nothing ever lands in the panel.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.362,
+ "file": "0cf27737b88b5f8a3dccd8f465eb4b1f.mp3",
+ "clip": "OAI-vue-15-StateRendering",
+ "at": "notepad"
+}

@@ -1,0 +1,9 @@
+{
+ "text": "I'm just asking what the app can do.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.576,
+ "file": "2f911804c543bd8524a753c373ff8bde.mp3",
+ "clip": "OAI-vue-01-Quickstart",
+ "at": "action"
+}

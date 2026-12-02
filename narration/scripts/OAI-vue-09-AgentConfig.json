@@ -3,35 +3,51 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the agent config page for Vue with OpenAI Agents, and I'm reporting a problem on this page."
+   "text": "Alright, this is the Agent Config page, Vue with OpenAI Agents, umm, and it has a problem."
   },
   {
    "at": "evidence",
-   "text": "This is the problem, umm, it says the page publishes the config with use agent context, but there's no Vue code for it."
+   "text": "It says the page publishes its config with use agent context, but there's no Vue code for that anywhere."
   },
   {
    "at": "evidence#2",
-   "text": "And the agent uses MODEL and chat settings, uh, which are never shown."
+   "text": "And the agent uses a model and chat settings that never get shown."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my project, the agent file is copied from the doc."
   },
   {
-   "at": "+",
-   "text": "These parts, the model settings and the Vue config selects, weren't on the page, so I added them myself."
+   "at": "added",
+   "text": "These model settings weren't on the page, I had to fill them in myself."
+  },
+  {
+   "at": "added#2",
+   "text": "And these Vue selects for tone and the rest, uh, I wrote those too."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. The agent replies, but only with my own frontend, the page's frontend code is all React."
+   "text": "Right, let's fire it up."
+  },
+  {
+   "at": "action",
+   "text": "I'm switching the tone to enthusiastic and asking a simple question."
+  },
+  {
+   "at": "sent",
+   "text": "Let's give it a sec."
+  },
+  {
+   "at": "result",
+   "text": "So it replies, but only because of the frontend I built, the page's own frontend is React."
   },
   {
    "at": "notepad",
-   "text": "So basically, the page should show how the Vue UI sends the config, but there's only React code and missing agent helpers."
+   "text": "Basically a Vue reader can't build this from the page, the frontend is React only and some agent helpers are missing."
   },
   {
    "at": "+",
-   "text": "Alright, that's the issue, kindly sort it out."
+   "text": "That's it for this page, it needs a fix."
   }
  ],
  "page": "agent-config"
