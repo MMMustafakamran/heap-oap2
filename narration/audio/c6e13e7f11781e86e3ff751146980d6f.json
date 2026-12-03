@@ -1,0 +1,9 @@
+{
+ "text": "It says the page publishes its config with useAgentContext, but there's no Vue code for that, the Code tab only has React files.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.334,
+ "file": "c6e13e7f11781e86e3ff751146980d6f.mp3",
+ "clip": "OAI-vue-09-AgentConfig",
+ "at": "evidence"
+}

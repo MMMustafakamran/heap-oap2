@@ -830,10 +830,10 @@
      }
     ],
     "note": [
-     "subagents page says supervisor delegates with a visible delegation log",
-     "agent does reply in chat but no log shows up anywhere",
-     "rendering a live delegation log is one line of text,no vue code at all",
-     "so the main part of the page,the log,cant be built from the doc"
+     "subagents page says the supervisor delegates and the ui shows a live delegation log",
+     "the log section is just two sentences,no vue code",
+     "only the python agent is given,nothing renders the delegations slot",
+     "so the main part of the page cant be built from the doc"
     ]
    }
   },
@@ -943,9 +943,9 @@
     ],
     "note": [
      "page says the ui publishes tone expertise and length with useagentcontext and the agent follows it",
-     "theres no vue code for that at all,the code tab only has react page.tsx and use-agent-config.ts",
+     "theres no vue code for that,the code tab only has react page.tsx and use-agent-config.ts",
      "agent_config.py also uses MODEL and chat_settings from demo_agents._common which is never shown",
-     "so a vue reader cant build it,i wrote the vue selects and the missing bits myself"
+     "so a vue reader has no frontend to build from the page"
     ]
    }
   }

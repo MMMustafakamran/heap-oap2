@@ -3,51 +3,27 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the Agent Config page, Vue with OpenAI Agents, umm, and it has a problem."
+   "text": "Alright, this is Agent Config for OpenAI Agents, the Vue version, and it has a gap."
   },
   {
    "at": "evidence",
-   "text": "It says the page publishes its config with use agent context, but there's no Vue code for that anywhere."
+   "text": "It says the page publishes its config with useAgentContext, but there's no Vue code for that, the Code tab only has React files."
   },
   {
    "at": "evidence#2",
-   "text": "And the agent uses a model and chat settings that never get shown."
-  },
-  {
-   "at": "ide",
-   "text": "Here's my project, the agent file is copied from the doc."
-  },
-  {
-   "at": "added",
-   "text": "These model settings weren't on the page, I had to fill them in myself."
-  },
-  {
-   "at": "added#2",
-   "text": "And these Vue selects for tone and the rest, uh, I wrote those too."
-  },
-  {
-   "at": "demo",
-   "text": "Right, let's fire it up."
-  },
-  {
-   "at": "action",
-   "text": "I'm switching the tone to enthusiastic and asking a simple question."
-  },
-  {
-   "at": "sent",
-   "text": "Let's give it a sec."
-  },
-  {
-   "at": "result",
-   "text": "So it replies, but only because of the frontend I built, the page's own frontend is React."
-  },
-  {
-   "at": "notepad",
-   "text": "Basically a Vue reader can't build this from the page, the frontend is React only and some agent helpers are missing."
+   "text": "And the agent here uses MODEL and chat settings from a common module that's never shown."
   },
   {
    "at": "+",
-   "text": "That's it for this page, it needs a fix."
+   "text": "So the frontend part, the actual settings UI, you'd have to write from scratch."
+  },
+  {
+   "at": "notepad",
+   "text": "Basically, no Vue frontend on a Vue page, and the agent leans on a file you never see."
+  },
+  {
+   "at": "+",
+   "text": "Anyway, that's what I found, have a look."
   }
  ],
  "page": "agent-config"

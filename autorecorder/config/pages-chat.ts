@@ -78,7 +78,7 @@ export const PAGES_CHAT: PageDefinition[] = [
     prompt: 'Hi, start a new thread about tide pools.',
   },
   {
-    id: 'agent-config',
+    id: 'agent-config', shape: 'doc', // AUTORECORDER §2b A (owner 2026-12-03)
     name: 'Agent Config (Vue)',
     videoName: 'AgentConfig',
     videoFile: '09-AgentConfig',

@@ -1,0 +1,9 @@
+{
+ "text": "Alright, this is Agent Config for OpenAI Agents, the Vue version, and it has a gap.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.269,
+ "file": "e5467eab871abe386b8b1e9072bc6836.mp3",
+ "clip": "OAI-vue-09-AgentConfig",
+ "at": "doc"
+}

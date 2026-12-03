@@ -3,47 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is the Sub-agents page for Vue, OpenAI Agents, and there's something missing here."
+   "text": "Ok so this is the Sub-Agents page for OpenAI Agents on Vue, and there's something off here."
   },
   {
    "at": "evidence",
-   "text": "This section's meant to give you the delegation log, but it's just one line of text, umm, no code."
-  },
-  {
-   "at": "ide",
-   "text": "This is my project with the agent code from the page."
-  },
-  {
-   "at": "added",
-   "text": "This common settings file, the agent imports it but the page never shows it, so I added it."
-  },
-  {
-   "at": "added#2",
-   "text": "And the Vue app around the chat, uh, I had to write that myself too."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, let's see it."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for a short paragraph so the supervisor hands it off."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, this one takes a bit."
-  },
-  {
-   "at": "result",
-   "text": "It answers in the chat, but there's no delegation log anywhere."
-  },
-  {
-   "at": "notepad",
-   "text": "So the log is the whole point of the page, and without any Vue code for it you can't build it."
+   "text": "So this is the section for the delegation log, and umm, it's just two lines of text, no Vue code at all."
   },
   {
    "at": "+",
-   "text": "Yeah, kindly look into it."
+   "text": "And the log is the whole point of the page, so a Vue reader can't build it from what's here."
+  },
+  {
+   "at": "notepad",
+   "text": "So the agent side is there, but the frontend for the log just isn't on the page."
+  },
+  {
+   "at": "+",
+   "text": "Yeah, that's the issue, please take a look."
   }
  ],
  "page": "subagents"
