@@ -149,9 +149,9 @@
     {
      "text": null,
      "clip": "OAI-vue-01-Quickstart",
-     "loom": "https://www.loom.com/share/b1b826701ba647d79eb22f91bf1cfb23",
+     "loom": "https://www.loom.com/share/5703551d1c4a49cdb3df524ea3263c5a",
      "narration": "narration/scripts/OAI-vue-01-Quickstart.json",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-04"
     }
    ],
    "review": {
@@ -457,8 +457,8 @@
     {
      "text": "Issue",
      "clip": "OAI-vue-15-StateRendering",
-     "loom": "https://www.loom.com/share/4812dc78b2ec4fe09ccd59c96309f5c6",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/0d9bcb28236444a59932af02991bf7ad",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/OAI-vue-15-StateRendering.json"
     }
    ],
@@ -568,8 +568,8 @@
     {
      "text": "Render agent state in your app - Vue",
      "clip": "OAI-vue-23-SharedStateRendering",
-     "loom": "https://www.loom.com/share/7e548054c37847169982cd362cddc8f6",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/3c69ca1090c64483befe7a396ea94215",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/OAI-vue-23-SharedStateRendering.json"
     }
    ],
@@ -810,8 +810,8 @@
     {
      "text": null,
      "clip": "OAI-vue-29-SubAgents",
-     "loom": "https://www.loom.com/share/4f1c4880c2d44941bb712da340ea2cf9",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/6bb7e83e66434ff5b2de0c7d7a12a2f7",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/OAI-vue-29-SubAgents.json"
     }
    ],
@@ -918,8 +918,8 @@
     {
      "text": "Issue",
      "clip": "OAI-vue-09-AgentConfig",
-     "loom": "https://www.loom.com/share/6539aa8368994d27b9bcb1fbdc6a756b",
-     "filmed": "2026-12-03",
+     "loom": "https://www.loom.com/share/2c51ab6c991049c7b0cd35e285f49613",
+     "filmed": "2026-12-04",
      "narration": "narration/scripts/OAI-vue-09-AgentConfig.json"
     }
    ],
